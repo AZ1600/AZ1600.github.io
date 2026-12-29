@@ -74,14 +74,14 @@ operations:
             <div class="container">
                 <div class="section-heading">
                     <h2>Selected work</h2>
-                    <p>Three projects I'd be glad to walk through in detail. Test totals come from my own runs in October and November 2026.</p>
+                    <p>Three projects I'd be glad to walk through in detail. Test totals come from runs between October and December 2026.</p>
                 </div>
 
                 <article class="case-study case-study--primary">
                     <div class="case-top"><span class="case-type">AWS · Applied AI</span></div>
                     <h3>RAG Ops Assistant</h3>
                     <p class="case-summary">Answers questions about operations documentation, shows its sources, and refuses when the documentation has no answer.</p>
-                    <div class="proof-strip"><span class="proof-chip">145 tests passed</span><span class="proof-chip">32 retrieval evaluation cases</span><span class="proof-chip">Deployed and verified on AWS</span></div>
+                    <div class="proof-strip"><span class="proof-chip">162 tests passed</span><span class="proof-chip">32 retrieval evaluation cases</span><span class="proof-chip">Deployed and verified on AWS</span></div>
                     <div class="case-layout">
                         <div>
                             <h4 class="case-subtitle">Problem</h4>
@@ -95,7 +95,7 @@ operations:
                         </div>
                         <aside class="evidence-panel">
                             <h4>Worth looking at</h4>
-                            <ul class="evidence-list"><li>Live responses recorded from the AWS deployment, including one citation mismatch</li><li>The citation guard that check led to</li><li>Resources destroyed after testing to control cost</li></ul>
+                            <ul class="evidence-list"><li>Live responses recorded from the AWS deployment, including one citation mismatch</li><li>The citation guard that check led to</li><li>A fix that keeps the service responsive while the model is answering</li><li>Resources destroyed after testing to control cost</li></ul>
                         </aside>
                     </div>
                 </article>
@@ -127,7 +127,7 @@ operations:
                     <div class="case-top"><span class="case-type">Kubernetes · Observability</span></div>
                     <h3>PlatformPilot</h3>
                     <p class="case-summary">One dashboard for pods, nodes, deployments, logs and Prometheus metrics, with automated diagnostics for common failures.</p>
-                    <div class="proof-strip"><span class="proof-chip">44 backend tests passed</span><span class="proof-chip">Viewer, operator and admin roles</span></div>
+                    <div class="proof-strip"><span class="proof-chip">83 backend tests passed</span><span class="proof-chip">Viewer, operator and admin roles</span></div>
                     <figure class="demo">
                         <img src="https://raw.githubusercontent.com/AZ1600/platform-pilot/main/screenshots/platformpilot-demo.gif" alt="Recording of the PlatformPilot dashboard" loading="lazy">
                         <figcaption>PlatformPilot running against a local cluster</figcaption>
@@ -145,7 +145,7 @@ operations:
                         </div>
                         <aside class="evidence-panel">
                             <h4>Worth looking at</h4>
-                            <ul class="evidence-list"><li>Role checks tested at the API, not only hidden in the interface</li><li>Structured findings exported to CloudOps Command Center</li></ul>
+                            <ul class="evidence-list"><li>A fix for healthy clusters being reported as failing, with tests that reproduce it</li><li>Role checks tested at the API, not only hidden in the interface</li><li>Structured findings exported to CloudOps Command Center</li></ul>
                         </aside>
                     </div>
                 </article>
